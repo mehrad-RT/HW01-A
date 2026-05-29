@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airbnb-ops"
+version = "0.1.0"
+dependencies = [
+    "pandas",
+    "tabulate",
+]
+requires-python = ">=3.9"
+
+[project.scripts]
+airbnb-ops = "airbnb_ops.cli:main"
